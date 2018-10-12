@@ -4,6 +4,8 @@
 * ESP8266 First Web Server : https://tttapa.github.io/ESP8266/Chap10%20-%20Simple%20Web%20Server.html
 * https://www.waveshare.com/wiki/2.7inch_e-Paper_HAT_(B)
 * Getting started with ESP NodeMcu using ArduinoIDE: https://www.hackster.io/Aritro/getting-started-with-esp-nodemcu-using-arduinoide-aa7267
+* Request library: http://docs.python-requests.org/en/master/user/quickstart/
+* Time: https://docs.python.org/2/library/time.html
 ## Instructions:
 * Connect Raspberry to ESP Wifi
 BUSY 18 -> D2, RST 11 -> D4, DC 22 -> D3, CS 24 -> D8, CLK 23 -> D5, DIN 19 -> D7, GND 20,6,14,9 -> GND, 3.3V 1 -> 3.3V
