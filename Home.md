@@ -14,3 +14,4 @@ BUSY 18 -> D2, RST 11 -> D4, DC 22 -> D3, CS 24 -> D8, CLK 23 -> D5, DIN 19 -> D
 https://github.com/ZinggJM/GxEPD
 ## Troubleshooting
 * https://forum.arduino.cc/index.php?topic=421205.0 - Arduino IDE doesn't find header file
+* https://stackoverflow.com/questions/9917178/last-element-in-ordereddict - last element in OrderedDict
