@@ -6,6 +6,8 @@
 * Getting started with ESP NodeMcu using ArduinoIDE: https://www.hackster.io/Aritro/getting-started-with-esp-nodemcu-using-arduinoide-aa7267
 * Request library: http://docs.python-requests.org/en/master/user/quickstart/
 * Time: https://docs.python.org/2/library/time.html
+* Dygraph: http://dygraphs.com/tests/steps.html
+* ESP8266: HTTP GET Requests https://techtutorialsx.com/2016/07/17/esp8266-http-get-requests/
 ## Instructions:
 * Connect Raspberry to ESP Wifi
 BUSY 18 -> D2, RST 11 -> D4, DC 22 -> D3, CS 24 -> D8, CLK 23 -> D5, DIN 19 -> D7, GND 20,6,14,9 -> GND, 3.3V 1 -> 3.3V
